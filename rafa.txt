@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Para Rafaela 💌</title>
+  <style>
+    :root{--bg:#0b0b0f;--card:#0f1720;--accent:#e76e6e;--text:#e6eef6}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+    body{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#071022 0%, #04121a 100%);padding:24px;color:var(--text)}
+    .card{width:100%;max-width:520px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.01));border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    h1{margin:0 0 6px;font-size:20px;letter-spacing:0.2px}
+    p.lead{margin:0 0 18px;color:rgba(230,238,246,0.85)}
+    .message{background:linear-gradient(180deg, rgba(231,110,110,0.06), rgba(0,0,0,0.02));padding:18px;border-radius:10px;margin-top:12px;border:1px solid rgba(231,110,110,0.12);display:none}
+    button.cta{display:inline-block;padding:12px 18px;border-radius:10px;border:none;background:transparent;color:var(--accent);cursor:pointer;font-weight:600;outline:none;border:1px solid rgba(231,110,110,0.18);backdrop-filter:blur(4px)}
+    footer{margin-top:16px;font-size:13px;color:rgba(230,238,246,0.6)}
+    .heart{color:var(--accent);font-weight:700;margin-left:6px}
+    @media (max-width:520px){.card{padding:20px}}
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <h1 id="title">Para Rafaela 💌</h1>
+    <p class="lead">Oi, Rafaela — eu preparei isso especialmente para você. Clique no botão abaixo quando quiser ler a mensagem.</p>
+    <button class="cta" id="showBtn">Clique aqui, Rafaela</button>
+    <div class="message" id="message" role="article">
+      <p>Eu não sou o melhor com palavras…</p>
+      <p>Mas queria te dizer algo sincero: a sua amizade significa muito para mim. Ultimamente venho sentindo que gostaria de tentar algo diferente, algo a mais entre nós.</p>
+      <p>Não sei exatamente como você se sente — e eu respeito totalmente qualquer resposta — mas adoraria que você pensasse com carinho sobre isso.</p>
+      <p><span class="heart">♥</span></p>
+    </div>
+    <footer>— De <strong>Anônimo</strong></footer>
+  </main>
+
+  <script>
+    const btn = document.getElementById('showBtn');
+    const msg = document.getElementById('message');
+    btn.addEventListener('click', ()=>{ msg.style.display = (msg.style.display === 'block') ? 'none' : 'block'; btn.blur(); });
+  </script>
+</body>
+</html>
